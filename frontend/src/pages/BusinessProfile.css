@@ -1,0 +1,76 @@
+/* frontend/src/pages/BusinessProfile.css */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.add-business-card {
+  background: white;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: var(--border-light);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 32px;
+}
+
+.business-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .business-form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.business-card {
+  background: white;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  color: var(--clr-text-muted);
+  transition: color 0.2s;
+}
+
+.delete-btn:hover {
+  color: var(--clr-danger-text);
+}
+
+.keyword-tag {
+  background: var(--clr-bg-app);
+  color: var(--clr-text-main);
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  border: var(--border-light);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px;
+  background: white;
+  border-radius: var(--radius-lg);
+  border: var(--border-light);
+  color: var(--clr-text-muted);
+}
